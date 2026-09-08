@@ -1,0 +1,9 @@
+name = "grocerynanny-api"
+main = "src/index.js"
+compatibility_date = "2026-09-08"
+
+[vars]
+ALLOWED_ORIGIN = "https://bizc0m.github.io"
+AI_PROVIDER = ""
+AI_MODEL = ""
+# AI_API_KEY is a Worker secret, never a plaintext variable in this file.

@@ -1,0 +1,18 @@
+.DS_Store
+Thumbs.db
+node_modules/
+.wrangler/
+.env
+.env.*
+.dev.vars
+wrangler.toml
+backups/
+*.bak
+build/
+dist/
+# Existing personal assets and invoice folders are preserved locally, not published.
+/Icon/
+/Content/
+/Icon?
+/*.png
+/test-results/
