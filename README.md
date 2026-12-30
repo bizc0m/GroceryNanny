@@ -89,3 +89,11 @@ Les vérifications navigateur sont consignées dans `VERIFICATION.md`, avec leur
 ## Sources techniques
 
 Consultées le 8 septembre 2026 : [GitHub Pages API](https://docs.github.com/en/rest/pages/pages), [Cloudflare multipart POST](https://developers.cloudflare.com/workers/examples/read-post/), [service workers MDN](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers). Aucun code tiers embarqué. Outils de contrôle externes : Node.js, Playwright (Apache-2.0) et Sharp (Apache-2.0, génération des icônes seulement).
+
+## Guide des interfaces
+
+Les rubriques sous le titre présentent le fonctionnement et les informations pratiques.
+
+![Consulter la fiche produit](docs/screenshots/accueil/consulter-la-fiche-produit-0eb547.png)
+
+[Consulter le guide · 1 vue](docs/guide-interfaces.md)
